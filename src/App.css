@@ -1,0 +1,389 @@
+@import "tailwindcss";
+#main{
+    overflow: hidden;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;            
+
+}
+.main{
+    background-image: url('./assets/imgs/background.png');
+  background-size: cover;      
+  background-position: center; 
+  height: 170vh;
+}
+[data-scroll-container] {
+  min-height: 100vh;
+}
+
+::selection {
+  background: #c9f31d; 
+  color: #000;         
+}
+ul>li{
+
+    transition: all ease 0.3s;
+}
+ul>li:hover{
+    cursor: pointer;
+    color: #c9f31d;
+    transition: all ease 0.3s;
+
+}
+.num{
+    writing-mode: vertical-lr;
+     text-orientation: sideways;
+}
+.scroll{
+     writing-mode: vertical-lr;
+     text-orientation: sideways;
+    
+}
+.middle-top{
+    transition: all ease 0.5s;
+
+}
+.middle-top:hover{
+    color: #c9f31d;
+    border-bottom:1px solid  #c9f31d;
+    cursor: pointer;
+    transition: all ease 0.5s;
+}
+@keyframes text-fill {
+  0% {
+    background-size: 0% 100%;
+    -webkit-text-stroke: 1px #c9f31d;  
+  }
+  99% {
+    -webkit-text-stroke: 1px #c9f31d;  
+  }
+  100% {
+    background-size: 100% 100%;
+    -webkit-text-stroke: 1px #c9f31d; 
+  }
+}
+
+.fill-text {
+  font-size: 8vw;
+  font-weight: bold;
+  color: transparent;
+  background-image: linear-gradient(#c9f31d, #c9f31d);
+  background-repeat: no-repeat;
+  background-position: left;
+  background-size: 0% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+
+  -webkit-text-stroke: 1px white;
+
+  display: inline-block;
+  padding-bottom: 17px;
+  /* padding-right: 5px; */
+
+  animation: text-fill 3s infinite linear 3s;
+}
+
+
+.arrow{
+    animation: swing 2s ease-in-out infinite alternate;
+}
+@keyframes swing{
+      0% {
+        transform: rotate(-15deg);
+      }
+      100% {
+        transform: rotate(15deg);
+      }
+}
+.cir{
+    animation:scale 2s ease-in-out infinite ;
+}
+@keyframes scale{
+    0%{
+        
+        scale: 1;
+    }
+    100%{
+        scale: 1.5;
+        opacity: 0;
+    }
+}
+.play{
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+    /* rotate: 90deg; */
+    
+}
+.about-btn>button{
+border: none;
+outline: none;
+
+font-size: 20px;
+padding: 16px 30px;
+border-radius: 5px;
+}
+
+.about-btn>button:hover{
+  cursor: pointer;
+}
+.personal-btm>div{
+  width:48%;
+  height:25vh;
+  border-radius: 10px;
+  /* border: 1px solid white; */
+  background-color: #1d1d1d;
+    transition: all ease 0.5s;
+    padding-left: 20px;
+    font-size: 20px;
+
+}
+.personal-btm>div:hover{
+  border: 1px solid #c9f31d;
+  transition: all ease 0.5s;
+  cursor: pointer;
+}
+.italic{
+  font-size: 30px;
+  font-family: cursive;
+}
+.p-right{
+  color: white;
+  transition: all ease 0.5s;
+}
+.pro-img>img{
+
+  transition: all ease-in-out 0.3s;
+}
+
+.pro1:hover{
+  cursor: pointer;
+}
+.pro1:hover>.pro-img>img{
+  scale: 1.1;
+  transition: all ease-in-out 0.3s;
+  cursor: pointer;
+
+}
+.pro1:hover>.pro-p>.p-right{
+  background-color: #c9f31d;
+  color:black;
+}
+.pro3:hover>.pro-p>.p-right{
+  background-color: #c9f31d;
+  color:black;
+}
+.pro3:hover>.pro-img>img{
+  scale: 1.1;
+  transition: all ease-in-out 0.3s;
+  cursor: pointer;
+
+}
+.pro5:hover>.pro-p>.p-right{
+  background-color: #c9f31d;
+  color:black;
+}
+.pro3:hover{
+  cursor: pointer;
+}
+
+
+.pro5-img>img{
+
+  transition: all ease-in-out 0.3s;
+}
+
+.pro5:hover{
+  cursor: pointer;
+}
+.pro5:hover>.pro5-img>img{
+  scale: 1.1;
+  transition: all ease-in-out 0.3s;
+  cursor: pointer;
+}
+.pro5-img{
+  overflow: hidden;
+}
+.service1{
+    transition: all ease 0.5s;
+
+}
+.service1:hover{
+  border-top:1px solid #c9f31d ;
+  border-bottom:1px solid #c9f31d ;
+  transition: all ease 0.5s;
+  cursor: pointer;
+}
+.ser-right-end{
+
+  transition: all ease 0.5s;
+}
+.service1:hover>.ser-right>.ser-right-end{
+  background-color: #c9f31d;
+  color: black;
+  transition: all ease 0.5s;
+}
+
+
+.service2{
+    transition: all ease 0.5s;
+
+}
+.service2:hover{
+  /* border-top:1px solid #c9f31d ; */
+  border-bottom:1px solid #c9f31d ;
+  transition: all ease 0.5s;
+    cursor: pointer;
+
+}
+.service2:hover>.ser-right>.ser-right-end{
+  background-color: #c9f31d;
+  color: black;
+  transition: all ease 0.5s;
+}
+
+.service3{
+    transition: all ease 0.5s;
+
+}
+.service3:hover{
+  /* border-top:1px solid #c9f31d ; */
+  border-bottom:1px solid #c9f31d ;
+  transition: all ease 0.5s;
+    cursor: pointer;
+
+}
+.service3:hover>.ser-right>.ser-right-end{
+  background-color: #c9f31d;
+  color: black;
+  transition: all ease 0.5s;
+}
+
+.service4{
+    transition: all ease 0.5s;
+
+}
+.service4:hover{
+  /* border-top:1px solid #c9f31d ; */
+  border-bottom:1px solid #c9f31d ;
+  transition: all ease 0.5s;
+    cursor: pointer;
+
+}
+.service4:hover>.ser-right>.ser-right-end{
+  background-color: #c9f31d;
+  color: black;
+  transition: all ease 0.5s;
+}
+
+.service5{
+    transition: all ease 0.5s;
+
+}
+.service5:hover{
+  /* border-top:1px solid #c9f31d ; */
+  border-bottom:1px solid #c9f31d ;
+  transition: all ease 0.5s;
+    cursor: pointer;
+
+}
+.service5:hover>.ser-right>.ser-right-end{
+  background-color: #c9f31d;
+  color: black;
+  transition: all ease 0.5s;
+}
+
+.blog-heading>p{
+  font-family: cursive;
+  color: #c9f31d;
+  font-size: 2vw;
+}
+.blog-cir{
+  border-radius: 50%;
+  cursor: pointer;
+}
+.inner-blog{
+  border-radius: 50%;
+  border: 1px solid #c9f31d;
+  transition: all ease-out 0.5s;
+
+}
+
+.blog-cir:hover>.inner-blog{
+  top: -16px;
+  transition: all ease-out 0.5s;
+
+}
+.blog1:hover{
+  border-bottom: 1px solid #c9f31d;
+  border-top: 1px solid #c9f31d;
+  cursor: pointer;
+      transition: all ease-out 0.5s;
+
+}
+.blog1{
+      transition: all ease-out 0.5s;
+
+}
+.blogh{
+      transition: all ease-out 0.5s;
+
+}
+.blog1:hover>.blog-left>.blogh{
+  color: #c9f31d;
+    transition: all ease-out 0.5s;
+    
+  }
+  .blog-img{
+
+    transition: all ease-out 0.5s;
+  }
+  .blog1:hover>.blog-img{
+  transition: all ease-out 0.5s;
+  opacity: 1;
+}
+.eye-icon{
+  border: 1px solid white;
+  border-radius: 50%;
+      transition: all ease-out 0.5s;
+
+}
+.blog1:hover>.eye-icon{
+  border: 1px solid  #c9f31d;
+  color: #c9f31d;
+      transition: all ease-out 0.5s;
+
+}
+
+.blog2:hover{
+  border-bottom: 1px solid #c9f31d;
+  cursor: pointer;
+      transition: all ease-out 0.5s;
+
+}
+.blog2:hover>.eye-icon{
+  border: 1px solid  #c9f31d;
+  color: #c9f31d;
+      transition: all ease-out 0.5s;
+
+}
+.blog2:hover>.blog-left>.blogh{
+  color: #c9f31d;
+    transition: all ease-out 0.5s;
+    
+  }
+  .blog2:hover>.blog-img{
+  transition: all ease-out 0.5s;
+  opacity: 1;
+}
+.contact-right>button{
+  outline: none;
+        transition: all ease-out 0.3s;
+
+}
+.contact-right>button:hover{
+  background-color: #c9f31d;
+  color: black;
+      transition: all ease-out 0.3s;
+      cursor: pointer;
+
+}
+
